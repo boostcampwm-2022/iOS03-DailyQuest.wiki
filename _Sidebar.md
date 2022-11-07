@@ -20,7 +20,7 @@
 ---
 
 ## 🤽‍♂️ 그라운드룰
-[공통사항과 워크플로우](https://github.com/boostcampwm-2022/iOS03-347km/wiki/%EA%B3%B5%ED%86%B5)  
+[공통사항과 워크플로우](https://github.com/boostcampwm-2022/iOS03-347km/wiki/%EA%B3%B5%ED%86%B5%EC%82%AC%ED%95%AD%EA%B3%BC-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0)  
 
 [스크럼과 코드리뷰 문화](https://github.com/boostcampwm-2022/iOS03-347km/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC%EA%B3%BC-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0-%EB%AC%B8%ED%99%94)  
 
