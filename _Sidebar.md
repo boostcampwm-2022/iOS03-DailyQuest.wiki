@@ -17,7 +17,7 @@
 ---
 
 ## 🤽‍♂️ 그라운드룰
-공통사항
+[공통사항](https://github.com/boostcampwm-2022/iOS03-347km/wiki/%EA%B3%B5%ED%86%B5)
 
 ---
 ## 💡 기획, 설계, 그리고 기술
