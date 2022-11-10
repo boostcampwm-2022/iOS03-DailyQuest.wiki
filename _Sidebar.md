@@ -28,6 +28,10 @@
 
 ---
 ## 💡 기획, 설계, 그리고 기술
+[피그마(디자인)](https://www.figma.com/file/zdhD5b69nDWcUQi0tFeRb7/view?node-id=0%3A1&t=b38rLzTnquCOe8ve-0)  
+
+[피그잼(기획)](https://www.figma.com/file/frI4mMRShKLT4gfZpWPIJU/flow?t=b38rLzTnquCOe8ve-0)
+
 ---
 ## 🗣️ 키노트
 [1주차_기획공유](https://github.com/boostcampwm-2022/iOS03-DailyQuest/blob/main/keynotes/week01/DailyQuest01_%EA%B8%B0%ED%9A%8D%EA%B3%B5%EC%9C%A0.pdf)
