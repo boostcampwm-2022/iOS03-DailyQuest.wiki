@@ -30,3 +30,4 @@
 ## 💡 기획, 설계, 그리고 기술
 ---
 ## 🗣️ 키노트
+[1주차_기획공유](https://github.com/boostcampwm-2022/iOS03-DailyQuest/blob/main/keynotes/week01/DailyQuest01_%EA%B8%B0%ED%9A%8D%EA%B3%B5%EC%9C%A0.pdf)
