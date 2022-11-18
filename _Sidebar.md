@@ -1,5 +1,8 @@
 ## Home
 ## 🧾 백로그
+
+[프로젝트 바로가기](https://github.com/orgs/boostcampwm-2022/projects/73)
+
 ---
 ## 👨‍👨‍👧‍👦 그룹 미팅 기록
 <details>
