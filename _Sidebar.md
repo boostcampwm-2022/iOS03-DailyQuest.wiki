@@ -61,4 +61,4 @@
 
 [3주차_데모발표](https://docs.google.com/presentation/d/15p8vo2Yv5DusvnN65wBOOE32ALkYjN2JyfrFpQg2eUE/edit#slide=id.p)
 
-[4주차_데모발표](https://docs.google.com/presentation/d/1LZBiXMyt3J113-vMUHjU5yedNhFdK-4ko9ZY1NgvQl0/edit#slide=id.g197fc797824_5_40)
+[4주차_데모발표](https://docs.google.com/presentation/d/1LZBiXMyt3J113-vMUHjU5yedNhFdK-4ko9ZY1NgvQl0/edit#slide=id.p)
