@@ -9,8 +9,3 @@
 ## 🧑‍💻 기술스택
 ![image 21](https://user-images.githubusercontent.com/26710036/201058333-68baf145-59bb-44a0-a050-2f0c9059a455.png)
 
-## 🧨 기술 포스팅
-|제목 및 링크|주제|작성일시|
-|:-:|:-:|:-:|
-|[Github Projects와 issues 이어주기](https://boiling-dodo-2b9.notion.site/Github-Projects-issues-c1521ae3c5e040319a54a24a8b191d4a)|`Github` `Github Issue` `Github Projects`|2022.11.09|
-|[코드로 붓질하기, Message Bubble을 그려보자](https://boiling-dodo-2b9.notion.site/bezier-path-0a0294e8551d4f6b9738a8c6453414e0)|`UIKit` `Message Bubble` `UIBezierPath`|2022.11.28|
