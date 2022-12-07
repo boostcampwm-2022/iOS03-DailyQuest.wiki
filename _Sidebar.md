@@ -59,6 +59,8 @@
 
 [피그잼(기획)](https://www.figma.com/file/frI4mMRShKLT4gfZpWPIJU/flow?t=b38rLzTnquCOe8ve-0)
 
+[피그잼(데이터 설계)](https://www.figma.com/file/wn96Ns85j4oyanFytIkaRm/Data?node-id=0%3A1&t=PBfvMxhhUh6C3Y2f-1)
+
 ---
 ## 🗣️ 키노트
 [1주차_기획공유](https://github.com/boostcampwm-2022/iOS03-DailyQuest/blob/main/keynotes/week01/DailyQuest01_%EA%B8%B0%ED%9A%8D%EA%B3%B5%EC%9C%A0.pdf)
