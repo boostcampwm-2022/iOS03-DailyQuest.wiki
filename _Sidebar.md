@@ -55,7 +55,7 @@
 
 ---
 ## 💡 기획, 설계, 그리고 기술
-[피그마(디자인)](https://www.figma.com/file/zdhD5b69nDWcUQi0tFeRb7/view?node-id=0%3A1&t=b38rLzTnquCOe8ve-0)  
+[피그마(디자인)](https://www.figma.com/file/jTuQW5tVUmr1qg7eIJJir8/Prototype?node-id=0%3A1&t=gN4KjAFWy6NPKMqK-1)  
 
 [피그잼(기획)](https://www.figma.com/file/frI4mMRShKLT4gfZpWPIJU/flow?t=b38rLzTnquCOe8ve-0)
 
